@@ -89,4 +89,3 @@ This is an MVP Agent Skill and local deterministic toolchain. It validates struc
 ## License
 
 MIT. The license covers this compiler, not manuscripts or generated project knowledge supplied by users.
-

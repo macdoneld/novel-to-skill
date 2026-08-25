@@ -1,0 +1,4 @@
+interface:
+  display_name: "Novel to Skill"
+  short_description: "Compile manuscripts into evidence-backed fiction skills"
+  default_prompt: "Use $novel-to-skill to turn my manuscript and existing project instructions into a validated, project-specific fiction skill."

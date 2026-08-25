@@ -1,0 +1,4 @@
+interface:
+  display_name: "South Roof Fiction"
+  short_description: "Write the synthetic South Roof story with verified continuity"
+  default_prompt: "Use $south-roof-fiction to continue the story from its current scene without inventing unsupported canon."
